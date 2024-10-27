@@ -1,3 +1,17 @@
+
+| Sl no. | Functions from User Perspective              | Functions from Designer Perspective                           |
+|-------|---------------------------------------------|--------------------------------------------------------------|
+| 1     | It should fold the cloth                    | It should sense the cloth                                    |
+| 2     | Ease of Use                                 | Ease of Use                                                  |
+| 3     | Cost-effectiveness                          | It should fold different types of clothes                    |
+| 4     |                                             | It should indicate error                                     |
+| 5     |                                             | It should be user-friendly                                   |
+| 6     |                                             | Correct fabric alignment                                     |
+| 7     |                                             | Accurate folding                                             |
+| 8     |                                             | It should detect errors like improper fabric placement       |
+| 9     |                                             | Durable and Low maintenance                                  |
+| 10    |                                             | High speed operation                                         |
+
 **2.1 List of Identified Functions:**
 
 | Serial No. | Functions                          |
