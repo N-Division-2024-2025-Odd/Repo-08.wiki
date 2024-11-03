@@ -1,15 +1,34 @@
 **4.1 Subsystems Identified:**
 
-![image](https://github.com/user-attachments/assets/b7f7d23c-09b6-4b0f-b9b4-08fc453e8015)
+
+| SL. No. | Subsystem             |
+|---------|------------------------|
+| 1       | Fabric folding unit    |
+| 2       | Processing unit        |
+| 3       | Output unit            |
+
 
 **4.1.1 Subsystem 1:**
 
-![image](https://github.com/user-attachments/assets/9844bcff-021d-479c-8445-f77d9a0bae96)
+| SL. No. | Subsystem             |
+|---------|------------------------|
+| 1       | Fabric folding unit    |
+| 2       | Processing unit        |
+| 3       | Output unit            |
 
 **4.1.2 Subsystem 2:**
 
-![image](https://github.com/user-attachments/assets/14445d8f-300d-4bfb-ad64-d6a73fcde3c9)
+| SL. No. | Subsystem             |
+|---------|------------------------|
+| 1       | Fabric folding unit    |
+| 2       | Processing unit        |
+| 3       | Output unit            |
 
 **4.1.3 Subsystem 3:**
 
-![image](https://github.com/user-attachments/assets/6ca3450b-04b0-465a-b384-3c44045594c4)
+| Subsystem 3              | Subsystem 1 | Subsystem 2 |
+|---------------|-------------|-------------|
+| Spatial       | No          | Yes         |
+| Data          | No          | Yes         |
+| Material      | No          | No          |
+
