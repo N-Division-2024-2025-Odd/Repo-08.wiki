@@ -1,6 +1,7 @@
 ## Flowchart
 
-![image](https://github.com/user-attachments/assets/dfbe8aab-94fa-4118-889c-99bfc04377ec)
+![image](https://github.com/user-attachments/assets/ffa7fece-25e7-4a9e-beb2-5db3fe128031)
+
 
 ## Circuit Diagram
 
