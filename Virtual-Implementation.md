@@ -1,9 +1,9 @@
-## Flowchart
+#  Flowchart:
 
 ![WhatsApp Image 2025-01-06 at 11 19 39_8b0e9def](https://github.com/user-attachments/assets/8b9bcba8-8816-4cb0-989e-83b7e71cdcb6)
 
 
-## Circuit Diagram
+#  Circuit Diagram
 
 ![image](https://github.com/user-attachments/assets/6eae661f-815c-4418-b583-676efcfe11c0)
 
