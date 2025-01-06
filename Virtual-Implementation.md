@@ -1,46 +1,46 @@
 ## Flowchart
 
-![image](https://github.com/user-attachments/assets/ffa7fece-25e7-4a9e-beb2-5db3fe128031)
+![WhatsApp Image 2025-01-06 at 11 19 39_8b0e9def](https://github.com/user-attachments/assets/8b9bcba8-8816-4cb0-989e-83b7e71cdcb6)
 
 
 ## Circuit Diagram
 
-![image](https://github.com/user-attachments/assets/6e170b74-c3f1-4174-9629-ffa44f4dd81e)
-
+![image](https://github.com/user-attachments/assets/6eae661f-815c-4418-b583-676efcfe11c0)
 
 ## 2D-Sketches
+
 # Side Folding Panels:
 
-![image](https://github.com/user-attachments/assets/34839a81-98c2-4d5c-ac8f-f4c6150dbb3e)
+![WhatsApp Image 2025-01-06 at 10 50 54_dafcc8dc](https://github.com/user-attachments/assets/2d5a6269-84ab-43ce-aa3f-d10061978398)
 
-# Small Folding Panels:
+# Middle Panel:
 
-![Small Folding Panels](https://github.com/user-attachments/assets/e03daa2d-baaf-4ad1-bd7e-b457dc5ebc21)
-
-# Dividing Panels:
-
-![dividing Panels](https://github.com/user-attachments/assets/9697bdb7-17d8-493d-a0a6-4b4e71f69d10)
+![WhatsApp Image 2025-01-06 at 10 50 54_624801a4](https://github.com/user-attachments/assets/f4c409e9-e915-4c96-b3e0-cf1aa142f68a)
 
 # Outer Box:
 
-![image](https://github.com/user-attachments/assets/b0ef0115-ef76-4447-91ce-1b8e1d800481)
+![WhatsApp Image 2025-01-06 at 10 51 53_3368951b](https://github.com/user-attachments/assets/a570a5e8-b59d-4f4c-b6f9-020b23c05e1e)
+
+# Front Flap:
+
+![WhatsApp Image 2025-01-06 at 10 51 07_ef1cc9ac](https://github.com/user-attachments/assets/3535d649-2713-4225-8c33-0ad293db830c)
 
 ## 3D-Models
 
 # Side Folding Panels:
 
-![image](https://github.com/user-attachments/assets/f2389023-334f-4e4f-be0a-5b0b524de53e)
+![image](https://github.com/user-attachments/assets/92434746-8d58-4175-aef0-157a3f298b44)
 
-# Small Folding Panels:
+# Middle Panel:
 
-![image](https://github.com/user-attachments/assets/596cab88-b115-4750-a6bb-3d71f67b43ae)
+![image](https://github.com/user-attachments/assets/1bb1470f-7b66-46cb-a210-fe5b2fd0a363)
 
-# Dividing Panels:
+# Front Panel:
 
-![image](https://github.com/user-attachments/assets/fef9e448-0f74-4060-b9f2-89c1eb0f11be)
+![image](https://github.com/user-attachments/assets/7f2016af-edc6-4d3e-8c44-6fa4f75d20cc)
 
 # Outer Box:
 
-![image](https://github.com/user-attachments/assets/73064280-7150-41b6-a3cd-76d64f724f31)
+![image](https://github.com/user-attachments/assets/68e4c84e-74d8-4e23-85d8-4a9257605f41)
 
 
