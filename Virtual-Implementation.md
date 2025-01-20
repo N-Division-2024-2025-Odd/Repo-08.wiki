@@ -1,11 +1,12 @@
 #  Flowchart:
 
-![WhatsApp Image 2025-01-06 at 11 19 39_8b0e9def](https://github.com/user-attachments/assets/8b9bcba8-8816-4cb0-989e-83b7e71cdcb6)
+![WhatsApp Image 2025-01-20 at 05 44 37_a95a20ce](https://github.com/user-attachments/assets/a485a99f-6a5b-4b68-a230-6661f88cecea)
 
 
 #  Circuit Diagram
 
-![image](https://github.com/user-attachments/assets/6eae661f-815c-4418-b583-676efcfe11c0)
+![WhatsApp Image 2025-01-20 at 06 14 37_df293aa5](https://github.com/user-attachments/assets/bcb0845a-5925-427b-aba4-20ade68bf039)
+
 
 # 2D-Sketches
 
@@ -21,9 +22,6 @@
 
 ![WhatsApp Image 2025-01-06 at 10 51 53_3368951b](https://github.com/user-attachments/assets/a570a5e8-b59d-4f4c-b6f9-020b23c05e1e)
 
-###  Front Flap:
-
-![WhatsApp Image 2025-01-06 at 10 51 07_ef1cc9ac](https://github.com/user-attachments/assets/3535d649-2713-4225-8c33-0ad293db830c)
 
 #  3D-Models
 
@@ -35,15 +33,14 @@
 
 ![image](https://github.com/user-attachments/assets/1bb1470f-7b66-46cb-a210-fe5b2fd0a363)
 
-###  Front Panel:
-
-![image](https://github.com/user-attachments/assets/7f2016af-edc6-4d3e-8c44-6fa4f75d20cc)
-
 ###  Outer Box:
 
 ![image](https://github.com/user-attachments/assets/68e4c84e-74d8-4e23-85d8-4a9257605f41)
 
+### Linkage:
+
+![image](https://github.com/user-attachments/assets/23e72c87-78de-467a-9871-755437443811)
+
 ### Final:
 
-![{FD7735AD-7CBE-43C7-A7DC-D532CDCB3B45}](https://github.com/user-attachments/assets/7eea2875-78e8-4e8e-89e3-360d286c7bd3)
-
+![image](https://github.com/user-attachments/assets/1af8f1a2-bdc5-4241-bdb1-bcbbb874c29b)
