@@ -13,5 +13,5 @@ The folding panels are controlled by the linkage mechanism, allowing for precise
 
 An IR sensor detects cloth presence and signals the Arduino to trigger the DC motors folding sequence.
 
-![WhatsApp Image 2025-01-16 at 20 11 21_432d07a7](https://github.com/user-attachments/assets/d0c570d6-5585-4bff-880b-3b24fef90b8f)
+![image](https://github.com/user-attachments/assets/40552e35-408e-436e-a5e1-0d3ae2f67943)
 
